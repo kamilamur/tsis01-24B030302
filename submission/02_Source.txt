@@ -8,4 +8,4 @@ Shareable project URL: Not provided
 Source: src/
 Documentation: docs/
 AI exchanges: ai/
-Release tag: v1.0 (to be created after final files are committed)
+Release tag: v1.0
