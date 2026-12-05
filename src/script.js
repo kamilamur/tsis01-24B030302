@@ -46,7 +46,7 @@ const translations = {
     ],
     "plans": "I aim to become a Data Analyst or SOC Analyst / Cybersecurity Specialist, focusing on data-driven decisions, threat detection and incident response.",
     "contact": "Connect with me on Telegram",
-    "privacy": "This website has no registration, analytics scripts or contact forms. Telegram is an external service with its own privacy policy. The hosting provider may process access logs.",
+    "privacy": "This website has no registration, analytics scripts or contact forms. Telegram is an external service with its own privacy policy. The selected language is stored locally in your browser. The hosting provider may process access logs.",
     "cta": "Explore my projects",
     "footer": "Personal student portfolio"
   },
@@ -97,7 +97,7 @@ const translations = {
     ],
     "plans": "Хочу стать аналитиком данных или SOC-аналитиком / специалистом по кибербезопасности, заниматься анализом данных, обнаружением угроз и реагированием на инциденты.",
     "contact": "Связаться со мной в Telegram",
-    "privacy": "На сайте нет регистрации, аналитических скриптов и контактных форм. Telegram — внешний сервис со своей политикой конфиденциальности. Хостинг может обрабатывать журналы доступа.",
+    "privacy": "На сайте нет регистрации, аналитических скриптов и контактных форм. Telegram — внешний сервис со своей политикой конфиденциальности. Выбранный язык сохраняется локально в браузере. Хостинг может обрабатывать журналы доступа.",
     "cta": "Посмотреть проекты",
     "footer": "Персональное студенческое портфолио"
   },
@@ -148,12 +148,13 @@ const translations = {
     ],
     "plans": "Деректер талдаушысы немесе SOC талдаушысы / киберқауіпсіздік маманы болғым келеді. Деректерді талдауға, қауіптерді анықтауға және оқиғаларға жауап беруге қызығамын.",
     "contact": "Telegram арқылы байланысу",
-    "privacy": "Сайтта тіркелу, аналитикалық скрипттер және байланыс формалары жоқ. Telegram — өз құпиялылық саясаты бар сыртқы сервис. Хостинг кіру журналдарын өңдеуі мүмкін.",
+    "privacy": "Сайтта тіркелу, аналитикалық скрипттер және байланыс формалары жоқ. Telegram — өз құпиялылық саясаты бар сыртқы сервис. Таңдалған тіл браузерде жергілікті сақталады. Хостинг кіру журналдарын өңдеуі мүмкін.",
     "cta": "Жобаларды көру",
     "footer": "Жеке студенттік портфолио"
   }
 };
 const sections = ['intro','education','subjects','activities','projects','plans','contact','privacy'];
 function node(tag,text,cls){const el=document.createElement(tag);el.textContent=text;if(cls)el.className=cls;return el;}
-function render(lang){const d=translations[lang];document.documentElement.lang=lang;document.title=d.name+' | '+d.footer;document.querySelector('#name').textContent=d.name;document.querySelector('#bio').textContent=d.intro;document.querySelector('#cta').textContent=d.cta;document.querySelector('#footer').textContent=d.footer+' · '+d.name;const nav=document.querySelector('#nav');nav.replaceChildren();sections.forEach((s,i)=>{const a=node('a',d.nav[i]);a.href='#'+s;nav.append(a);if(i===0)return;document.querySelector('#'+s+' h2').textContent=d.nav[i];const c=document.querySelector('#content-'+s);c.replaceChildren();c.className='content';if(Array.isArray(d[s])){c.classList.add('tiles');d[s].forEach((item,j)=>{const tile=node('article','','tile');tile.append(node('h3',item));if(s==='projects')tile.append(node('p',d.descriptions[j]));c.append(tile);});}else if(s==='contact'){const a=node('a',d.contact+' · @yqaplt','button');a.href='https://t.me/yqaplt';a.rel='noopener noreferrer';c.append(a);}else c.append(node('p',d[s]));});document.querySelectorAll('[data-testid^="lang-"]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.testid==='lang-'+lang)));}
-document.querySelectorAll('[data-testid^="lang-"]').forEach(b=>b.addEventListener('click',()=>render(b.dataset.testid.slice(5))));render('en');
+const ui = {en:['KZ','Skip to content','Back to top ↑','Sections','Language'],ru:['КЗ','Перейти к содержимому','Наверх ↑','Разделы','Язык'],kk:['KZ','Мазмұнға өту','Жоғары ↑','Бөлімдер','Тіл']};
+function render(lang){const d=translations[lang];const u=ui[lang];document.querySelector('[data-testid="lang-kk"]').textContent=u[0];document.querySelector('#skip').textContent=u[1];document.querySelector('#back-top').textContent=u[2];document.querySelector('#nav').setAttribute('aria-label',u[3]);document.querySelector('.languages').setAttribute('aria-label',u[4]);try{localStorage.setItem('portfolioLanguage',lang);}catch(e){}document.documentElement.lang=lang;document.title=d.name+' | '+d.footer;document.querySelector('#name').textContent=d.name;document.querySelector('#bio').textContent=d.intro;document.querySelector('#cta').textContent=d.cta;document.querySelector('#footer').textContent=d.footer+' · '+d.name;const nav=document.querySelector('#nav');nav.replaceChildren();sections.forEach((s,i)=>{const a=node('a',d.nav[i]);a.href='#'+s;nav.append(a);if(i===0)return;document.querySelector('#'+s+' h2').textContent=d.nav[i];const c=document.querySelector('#content-'+s);c.replaceChildren();c.className='content';if(Array.isArray(d[s])){c.classList.add('tiles');d[s].forEach((item,j)=>{const tile=node('article','','tile');tile.append(node('h3',item));if(s==='projects')tile.append(node('p',d.descriptions[j]));c.append(tile);});}else if(s==='contact'){const a=node('a',d.contact+' · @yqaplt','button');a.href='https://t.me/yqaplt';a.rel='noopener noreferrer';c.append(a);}else c.append(node('p',d[s]));});document.querySelectorAll('[data-testid^="lang-"]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.testid==='lang-'+lang)));}
+document.querySelectorAll('[data-testid^="lang-"]').forEach(b=>b.addEventListener('click',()=>render(b.dataset.testid.slice(5))));let initial='en';try{const saved=localStorage.getItem('portfolioLanguage');if(['en','ru','kk'].includes(saved))initial=saved;}catch(e){}render(initial);
