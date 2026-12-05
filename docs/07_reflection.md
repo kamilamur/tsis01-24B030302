@@ -1,10 +1,17 @@
 # Reflection (400-600 words)
 
 ## From first prompt to launch
+My TSIS project is a multilingual personal portfolio website that presents my education, academic interests, activities, projects and career plans. I wanted the website to have a pink visual style and support Kazakh, Russian and English. I used ChatGPT as an AI-assisted development platform to help transform the initial idea into requirements, a website prototype and supporting documentation. The project uses HTML, CSS and JavaScript rather than a complex framework because its main purpose is to present information and provide straightforward navigation.
+
+The first iteration focused on the essential website features. The portfolio includes information about my interests and projects, including MedCore, Countries Population and Life Quality, and Air Quality Pipeline. Tennis Analytics is presented as a future project idea rather than a completed application. The second iteration focused on usability. The visible Kazakh language label was changed to KZ or КЗ while retaining the standard internal language code. Language persistence, keyboard navigation and a Back to Top control were also addressed. These changes demonstrate how an initial prototype can be improved without replacing its main structure.
 
 ## What I verified
+I reported twelve successful manual tests for the first iteration and five successful additional tests for the second iteration. These checks covered language switching, navigation, project content, the Telegram link, privacy information, mobile responsiveness and the new usability features. I also encountered a repository organization problem when the source files were placed inside a nested src directory. Moving the files into the correct directory resolved the reported problem. This experience highlighted the importance of checking file paths before deployment.
+
+I created a free InfinityFree hosting account and uploaded the three website source files directly into the htdocs directory. After publication, I checked HTTPS access, the three languages, visual styling, the contact link and mobile access. A friend also tried the published website and gave positive feedback about its appearance and operation. This feedback was useful as an initial independent usability check, although it was not a formal accessibility or security audit.
 
 ## Remaining limitations
+The project is a static portfolio rather than a full web application. It does not include authentication, a database or an administrative interface. These features are unnecessary for its current purpose. Manual testing provides useful evidence, but successful checks do not prove that the website works perfectly in every browser or for every user. A more systematic assessment of color contrast, assistive technology compatibility and performance would strengthen the quality evidence. Free hosting also introduces limitations outside the control of the website developer.
 
 ## Next improvement
-
+A useful next step would be to introduce automated regression tests for language switching, navigation and responsive behavior. I would also expand independent testing and document specific feedback rather than relying only on general impressions. This project illustrates that AI-generated code still requires human decisions, verification and documentation. For future projects, I would keep requirements, acceptance criteria, test results and source changes synchronized throughout development. This would make the final release easier to reproduce and maintain, while reducing the risk of errors during submission and deployment.
