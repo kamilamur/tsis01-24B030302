@@ -1,0 +1,13 @@
+flowchart LR
+ V((Visitor))
+ subgraph P[Portfolio website]
+ A([Read portfolio sections])
+ B([Switch language])
+ C([Explore projects])
+ D([Navigate by section])
+ E([Read privacy statement])
+ F([Open Telegram contact])
+ G([Return to top])
+ end
+ V --- A & B & C & D & E & F & G
+ F --> T[External Telegram]

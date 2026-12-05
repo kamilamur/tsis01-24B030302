@@ -1,0 +1,9 @@
+flowchart TD
+ B[Visitor browser] --> H[index.html: semantic page shell]
+ H --> C[style.css: responsive layout and focus styles]
+ H --> J[script.js: rendering and event handlers]
+ J --> D[Embedded EN RU KK translations]
+ J --> L[(Browser localStorage: portfolioLanguage)]
+ J --> H
+ H --> T[External Telegram link]
+ S[Static HTTPS hosting] --> B
