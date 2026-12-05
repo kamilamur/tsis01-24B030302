@@ -1,9 +1,17 @@
 # AI workflow and agentic review
 
 ## Context given to the agent
+ChatGPT reviewed the iteration 2 archive (HTML, CSS and JavaScript portfolio), course requirements and author-reported manual checks. The live repository and hosted site were not independently verified.
 
 ## Review findings
 
 | ID | Suggestion | Decision | Reason | Evidence (commit, file, test) |
 | --- | --- | --- | --- | --- |
-| R-01 |  |  |  |  |
+| R-01 | Persist selected language | accepted | Improves repeat visits; storage exceptions are caught | src/script.js; T-14 |
+| R-02 | Support keyboard navigation | accepted | Native links and buttons and skip link improve access | src/index.html; T-16 |
+| R-03 | Add back-to-top link | accepted | Easier navigation on long page | src/index.html; T-15 |
+| R-04 | Rename visible KK label to KZ / КЗ | corrected | Preserve required lang-kk marker and kk language metadata | src/script.js; T-13 |
+| R-05 | Add a personal portrait | rejected | Optional; author and assistant discussed privacy; current design uses a monogram instead | src/index.html; privacy discussion |
+
+## Verification and limitations
+The author reported five passing manual checks on 2026-12-05. Static inspection confirms the language markers, eight content sections, UTF-8, viewport, textContent rendering and HTTPS Telegram link. Browser automation, independent user testing, deployed checks and full repository secret review remain pending. The single-file render function could be split in a future iteration for maintainability. Confirm the author's rejection of the portrait and add actual commit SHA and screenshot paths before final submission.

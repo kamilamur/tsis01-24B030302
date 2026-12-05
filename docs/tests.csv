@@ -11,3 +11,8 @@ T-09,AC-05,content,Inspect Tennis Analytics card,Tennis Analytics displayed,Auth
 T-10,AC-06,links,Select Telegram link,Telegram link works,Author reported PASS: Telegram link works,PASS,2026-12-05,,
 T-11,AC-07,privacy,Inspect privacy section,Privacy statement present,Author reported PASS: Privacy statement present,PASS,2026-12-05,,
 T-12,,responsive,Set viewport width to 375 px,Layout adapts without horizontal scrolling,Author reported PASS: Layout adapts without horizontal scrolling,PASS,2026-12-05,,
+T-13,AC-01,language,Inspect Kazakh selector in English and Russian,KZ / КЗ instead of KK,Author reported PASS: KZ / КЗ instead of KK,PASS,2026-12-05,,
+T-14,,persistence,Select language and reload,Selected language retained,Author reported PASS: Selected language retained,PASS,2026-12-05,,
+T-15,,navigation,Activate back to top,Top reached,Author reported PASS: Top reached,PASS,2026-12-05,,
+T-16,,accessibility,Navigate links using Tab,Keyboard navigation works,Author reported PASS: Keyboard navigation works,PASS,2026-12-05,,
+T-17,,responsive,Inspect iteration 2 on mobile,Mobile layout displays correctly,Author reported PASS: Mobile layout displays correctly,PASS,2026-12-05,,
