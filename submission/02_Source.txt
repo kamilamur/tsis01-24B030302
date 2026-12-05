@@ -1,2 +1,11 @@
-Repository: https://github.com/
-Vibe platform project: https://
+TSIS #01 — Multilingual Personal Portfolio
+Author: Muralinova Kamila
+Repository: https://github.com/kamilamur/tsis01-24B030302
+Website: https://kamila-portfolio.rf.gd/
+Vibe-coding platform: ChatGPT (GPT-6.2)
+Platform URL: https://chatgpt.com/
+Shareable project URL: Not provided
+Source: src/
+Documentation: docs/
+AI exchanges: ai/
+Release tag: v1.0 (to be created after final files are committed)
