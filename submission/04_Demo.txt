@@ -1,4 +1,8 @@
-URL: https://
+URL: https://kamila-portfolio.rf.gd
 Commit: v1.0
-Test credentials: see submission form / not required
+Test credentials: not required
 Known limitations:
+- JavaScript is required for translated content.
+- Free InfinityFree hosting may have resource limits or availability interruptions.
+- Full cross-browser, screen-reader, contrast and security audits are not established.
+- Tennis Analytics is a planned project.
