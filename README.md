@@ -24,7 +24,7 @@ A responsive personal portfolio presenting education, academic interests, activi
 - **MedCore:** patient appointment, queue and reminder management.
 - **Countries Population & Life Quality:** analysis of population, GDP, life expectancy and happiness.
 - **Air Quality Pipeline:** collection, processing and analysis of air quality data.
-- **Tennis Analytics:** a proposed future project, not a completed application.
+- **Tennis Analytics:** a proposed future project.
 
 ## Technologies
 
