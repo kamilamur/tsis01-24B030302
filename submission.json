@@ -1,11 +1,11 @@
 {
-  "student_id": "",
-  "full_name": "",
-  "group": "",
-  "site_url": "https://",
-  "repo_url": "https://github.com/",
+  "student_id": "24B030302",
+  "full_name": "Muralinova Kamila",
+  "group": "Tue, 13 - 16",
+  "site_url": "https://kamila-portfolio.rf.gd",
+  "repo_url": "https://github.com/kamilamur/tsis01-24B030302",
   "release_tag": "v1.0",
-  "vibe_platform": "",
+  "vibe_platform": "ChatGPT",
   "vibe_project_url": "",
   "languages": [
     "kk",
@@ -13,5 +13,10 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "JavaScript is required for translated content.",
+    "Free InfinityFree hosting may have resource limits or availability interruptions.",
+    "Full cross-browser, screen-reader, contrast and security audits are not established.",
+    "Tennis Analytics is a planned project."
+  ]
 }
