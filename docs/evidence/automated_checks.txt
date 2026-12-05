@@ -1,0 +1,14 @@
+PASS | JavaScript syntax (Node.js)
+PASS | Three language buttons
+PASS | Eight required sections
+PASS | UTF-8 and viewport
+PASS | Local CSS and JS exist
+PASS | Translation keys match
+PASS | Four projects and descriptions per language
+PASS | Static anchor targets exist
+PASS | No images missing alt
+PASS | No insecure HTTP URLs
+PASS | No obvious credential patterns
+PASS | No common HTML injection sinks
+PASS | No forms or password inputs
+13/13 passed
