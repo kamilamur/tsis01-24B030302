@@ -1,1 +1,13 @@
 test_id,ac_id,category,steps,expected,actual,result,date,evidence,fix
+T-01,AC-01,language,Select Kazakh,Kazakh content displayed,Author reported PASS: Kazakh content displayed,PASS,2026-12-05,,
+T-02,AC-01,language,Select Russian,Russian content displayed,Author reported PASS: Russian content displayed,PASS,2026-12-05,,
+T-03,AC-01,language,Select English,English content displayed,Author reported PASS: English content displayed,PASS,2026-12-05,,
+T-04,AC-02,navigation,Use section navigation,All sections reachable,Author reported PASS: All sections reachable,PASS,2026-12-05,,
+T-05,AC-03,navigation,Select Explore my projects,Projects section reached,Author reported PASS: Projects section reached,PASS,2026-12-05,,
+T-06,AC-04,content,Inspect MedCore card,MedCore displayed,Author reported PASS: MedCore displayed,PASS,2026-12-05,,
+T-07,AC-04,content,Inspect Countries Population card,Countries Population displayed,Author reported PASS: Countries Population displayed,PASS,2026-12-05,,
+T-08,AC-05,content,Inspect Air Quality Pipeline card,Air Quality Pipeline displayed,Author reported PASS: Air Quality Pipeline displayed,PASS,2026-12-05,,
+T-09,AC-05,content,Inspect Tennis Analytics card,Tennis Analytics displayed,Author reported PASS: Tennis Analytics displayed,PASS,2026-12-05,,
+T-10,AC-06,links,Select Telegram link,Telegram link works,Author reported PASS: Telegram link works,PASS,2026-12-05,,
+T-11,AC-07,privacy,Inspect privacy section,Privacy statement present,Author reported PASS: Privacy statement present,PASS,2026-12-05,,
+T-12,,responsive,Set viewport width to 375 px,Layout adapts without horizontal scrolling,Author reported PASS: Layout adapts without horizontal scrolling,PASS,2026-12-05,,

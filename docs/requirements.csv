@@ -1,1 +1,29 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,"Switch between Kazakh, Russian and English",high,1
+FR-02,FR,,Navigate all eight content sections,high,1
+FR-03,FR,,Open projects from the introduction CTA,high,1
+FR-04,FR,,Display MedCore and Countries Population projects,high,1
+FR-05,FR,,Display Air Quality Pipeline and planned Tennis Analytics,high,1
+FR-06,FR,,Provide a public Telegram contact link,high,1
+FR-07,FR,,Display a privacy statement,high,1
+FR-08,FR,,Retain selected language after reload,high,2
+NFR-01,NFR,,Responsive layout without horizontal scrolling at 375 px,high,1
+NFR-02,NFR,,Use UTF-8 and correct HTML language metadata,high,1
+NFR-03,NFR,,Support keyboard navigation and visible focus,high,2
+NFR-04,NFR,,Use HTTPS for public URLs,high,1
+NFR-05,NFR,,Avoid private data and credentials,high,1
+NFR-06,NFR,,Handle unavailable browser storage gracefully,high,2
+US-01,US,FR-01,As a visitor I want to select my preferred language,high,1
+AC-01,AC,US-01,"Given the homepage, when I select each language, then the corresponding content is displayed",high,1
+US-02,US,FR-02,As a visitor I want to navigate the portfolio,high,1
+AC-02,AC,US-02,"Given the homepage, when I select section links, then the corresponding sections are reached",high,1
+US-03,US,FR-03,As a visitor I want to explore projects,high,1
+AC-03,AC,US-03,"Given the introduction, when I select the projects CTA, then the projects section opens",high,1
+US-04,US,FR-04,As a recruiter I want to see academic projects,high,1
+AC-04,AC,US-04,"Given the projects section, when I read it, then MedCore and Countries Population are displayed",high,1
+US-05,US,FR-05,As a recruiter I want to see further projects,high,1
+AC-05,AC,US-05,"Given the projects section, when I read it, then Air Quality Pipeline and Tennis Analytics are displayed",high,1
+US-06,US,FR-06,As a visitor I want a contact method,high,1
+AC-06,AC,US-06,"Given the contact section, when I select Telegram, then the contact link works",high,1
+US-07,US,FR-07,As a visitor I want privacy information,high,1
+AC-07,AC,US-07,"Given the portfolio, when I reach privacy, then the privacy statement is displayed",high,1
